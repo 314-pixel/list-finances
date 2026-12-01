@@ -1,0 +1,134 @@
+{
+  "country": "RU",
+  "countryName": "Россия",
+  "currencyDefault": "RUB",
+  "catalogType": "curated-brand-starter-list",
+  "lastReviewed": "2026-11-30",
+  "completeness": "not-exhaustive",
+  "source": {
+    "name": "Банк России — реестр кредитных организаций",
+    "url": "https://www.cbr.ru/banking_sector/credit/FullCoList"
+  },
+  "note": "Каталог брендов для ручного выбора банка. Не является полным реестром и не подтверждает доступность конкретного продукта. Перед публикацией юридический статус и регистрационные сведения следует сверять с актуальной записью Банка России.",
+  "banks": [
+    {
+      "id": "sber",
+      "name": "Сбербанк",
+      "legal": "ПАО Сбербанк",
+      "registrationNumber": "1481",
+      "country": "RU"
+    },
+    {
+      "id": "vtb",
+      "name": "ВТБ",
+      "legal": "Банк ВТБ (ПАО)",
+      "registrationNumber": "1000",
+      "country": "RU"
+    },
+    {
+      "id": "alfa",
+      "name": "Альфа-Банк",
+      "legal": "АО «АЛЬФА-БАНК»",
+      "registrationNumber": "1326",
+      "country": "RU"
+    },
+    {
+      "id": "gazprom",
+      "name": "Газпромбанк",
+      "legal": "Газпромбанк",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "tbank",
+      "name": "Т-Банк",
+      "legal": "Т-Банк",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "rshb",
+      "name": "Россельхозбанк",
+      "legal": "АО «Россельхозбанк»",
+      "registrationNumber": "3349",
+      "country": "RU"
+    },
+    {
+      "id": "sovcom",
+      "name": "Совкомбанк",
+      "legal": "ПАО «Совкомбанк»",
+      "registrationNumber": "963",
+      "country": "RU"
+    },
+    {
+      "id": "psb",
+      "name": "ПСБ",
+      "legal": "ПСБ",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "mts",
+      "name": "МТС Банк",
+      "legal": "ПАО «МТС-Банк»",
+      "registrationNumber": "2268",
+      "country": "RU"
+    },
+    {
+      "id": "ozon",
+      "name": "Озон Банк",
+      "legal": "Озон Банк",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "spb",
+      "name": "Банк Санкт-Петербург",
+      "legal": "Банк Санкт-Петербург",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "akbars",
+      "name": "Ак Барс Банк",
+      "legal": "Ак Барс Банк",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "domrf",
+      "name": "Банк ДОМ.РФ",
+      "legal": "Банк ДОМ.РФ",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "raiffeisen",
+      "name": "Райффайзенбанк",
+      "legal": "Райффайзенбанк",
+      "registrationNumber": null,
+      "country": "RU"
+    },
+    {
+      "id": "module",
+      "name": "Модульбанк",
+      "legal": "АО КБ «Модульбанк»",
+      "registrationNumber": "1927",
+      "country": "RU"
+    },
+    {
+      "id": "absolut",
+      "name": "Абсолют Банк",
+      "legal": "АО «Абсолют Банк»",
+      "registrationNumber": "2306",
+      "country": "RU"
+    },
+    {
+      "id": "prim",
+      "name": "Примсоцбанк",
+      "legal": "ПАО СКБ Приморья «Примсоцбанк»",
+      "registrationNumber": "2733",
+      "country": "RU"
+    }
+  ]
+}
